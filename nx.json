@@ -231,5 +231,7 @@
 	"analytics": true,
 	"migrate": {
 		"agentic": true
-	}
+	},
+	"nxCloudId": "6b11278ed1dd68ca07d8a2d1",
+	"nxCloudUrl": "https://staging.nx.app"
 }
